@@ -21,4 +21,4 @@
 :HL["/resume/images/fifa-22.jpg","image"]
 :HL["/resume/images/battlefield-2042.jpg","image"]
 :HL["/resume/images/madden-nfl-22.jpg","image"]
-0:{"buildId":"klxBYrT365z3sp5sO6s4r","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+0:{"buildId":"9LVXrKDZgZZiKteb4caNn","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
